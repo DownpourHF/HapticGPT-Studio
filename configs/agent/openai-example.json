@@ -1,0 +1,19 @@
+{
+  "provider": {
+    "type": "openai"
+  },
+  "generation": {
+    "backend": "cuda",
+    "fallback": true,
+    "regenerate": false,
+    "generation_timeout_s": 120
+  },
+  "budget": {
+    "corrections": 2,
+    "llm_calls": 4,
+    "tool_calls": 24,
+    "ai_attempts": 5,
+    "seconds": 120,
+    "max_output_seconds": 10
+  }
+}

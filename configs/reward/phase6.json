@@ -1,0 +1,24 @@
+{
+  "version": "text-reward-v2",
+  "features": {"audio_hz": 16000, "frame_ms": 20, "mel_bands": 32, "sequence_frames": 125, "silence_rms": 0.001},
+  "tfidf": {"ngram_range": [1, 2], "min_df": 2, "sublinear_tf": true, "max_features": 4096},
+  "training": {"seeds": [11, 23, 47], "epochs": 30, "min_epochs": 8, "patience": 8, "audio_batch": 32, "text_batch": 15, "lr": 0.001, "weight_decay": 0.001, "audio_weight": 10, "text_weight": 1, "huber_delta": 0.1, "pair_limit": 32, "pair_seed": 2026},
+  "statistics": {"draws": 2000, "seed": 2026},
+  "experiments": {
+    "text_only": {"text": true, "haptic": false, "loss": "bce"},
+    "haptic_only": {"text": false, "haptic": true, "loss": "bce"},
+    "dual_bce": {"text": true, "haptic": true, "loss": "bce"},
+    "dual_joint03": {"text": true, "haptic": true, "loss": "joint", "lambda": 0.3},
+    "dual_joint10": {"text": true, "haptic": true, "loss": "joint", "lambda": 1.0},
+    "dual_rank": {"text": true, "haptic": true, "loss": "rank"},
+    "no_amplitude": {"text": true, "haptic": true, "loss": "joint", "lambda": 0.3, "profile": "no_amplitude"},
+    "rms": {"text": true, "haptic": true, "loss": "joint", "lambda": 0.3, "profile": "rms"},
+    "duration": {"text": true, "haptic": true, "loss": "bce", "profile": "duration"},
+    "audio_independent": {"audio": true},
+    "transfer_frozen": {"text": true, "haptic": true, "loss": "bce", "transfer": "frozen"},
+    "transfer_finetune": {"text": true, "haptic": true, "loss": "bce", "transfer": "finetune"},
+    "shared": {"audio": true, "text": true, "haptic": true, "loss": "bce", "shared": true}
+  },
+  "main_candidates": ["dual_bce", "dual_joint03", "dual_joint10", "dual_rank"],
+  "generation": {"target": 3, "seeds": [11, 47, 23, 59, 71, 97]}
+}

@@ -1,0 +1,19 @@
+{
+  "sound2hap": {
+    "repository": "yinanli1215/Sound2Hap",
+    "revision": "454d90c564d999a3ccf2446e99028c5d22912931",
+    "directory": "sound2hap",
+    "metadata_sha256": "16f3ba020b4e0b90f96335c0ecf76c09031fffe43711d0365bcfe9ee20a610c9"
+  },
+  "esc50": {
+    "repository": "karoldvl/ESC-50",
+    "revision": "33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6",
+    "directory": "esc50",
+    "metadata_sha256": "ca660da60191a97de289983a05821c9382d852a38a2ba8428980816b68cf6246"
+  },
+  "hapticgen": {
+    "repository": "HapticGen/hapticgen-dataset",
+    "revision": "4b03c7cc362169f24b9fa8c3aee6061e2d9583b0",
+    "directory": "hapticgen-dataset-4b03c7cc362169f24b9fa8c3aee6061e2d9583b0"
+  }
+}

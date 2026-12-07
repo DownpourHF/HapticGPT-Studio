@@ -1,0 +1,36 @@
+{
+  "sound2hap_revision": "b37ee9752c1758a29f31bb29aece1e4f0eba1cf8",
+  "encodec_revision": "0e2d0aed29362c8e8f52494baf3e6f99056b214f",
+  "sound2hap_files": {
+    "Sound2Hap_Models/inference_model1.py": "f43766ae20122c47b63fa21a749e677d69f78d1869c43615ff131b44474e3488",
+    "Sound2Hap_Models/inference_model2.py": "2ccaf9e90fa5320c7745e67630448ff584cd4ec74a0f68d0742eb0710fc22ed3",
+    "Signal_Processing_Algorithms/HapticGen.py": "7992280b908657e212a364045b5eec947d21b848ed9d723d8efe385e53b3c5ea",
+    "Signal_Processing_Algorithms/utils/normalization.py": "c042f23b587242b43bcd4eeed2dd38b26f129024cad943e508567c5af7c16f5e"
+  },
+  "encodec_files": {
+    "encodec/__init__.py": "d4f128d445945e121a4d6d885554b1b4d58c88b941feae6d0e33807264f8619e",
+    "encodec/__main__.py": "3c27588317827832985c4acb1eaf0a9118b1f737eae41fcca2a8cea0bcad1b7a",
+    "encodec/balancer.py": "e8b339d7789c67a44e65a99eef674fee2cda0b52677d00eb06dfc86feb29b5d9",
+    "encodec/binary.py": "2ee80a45b46f27807ca72f64ed95109424cf87edca348e0c60fc02256a7ada70",
+    "encodec/compress.py": "ac12406ec0e0d92314c460e7c4957a9eb9f58e55e853588ad1d41bfce135c7a2",
+    "encodec/distrib.py": "9c133a161202c5f4987315cb6821f33b0c8c4dce2e0eb01a1cdca0de3ec9d71b",
+    "encodec/model.py": "edb61be57f97127fe3423c03796f9f6b2f53c808dc3939dd4db3b54d5aa7d51f",
+    "encodec/modules/__init__.py": "df464b0516af77ae3f5ca79442e09d0f83592d6081e084f122a866581e84b0a8",
+    "encodec/modules/conv.py": "3393144458be7e87774933e291974b86120f6f9a951c6fbc7066931a9075096f",
+    "encodec/modules/lstm.py": "53d0511f2eb17f2a3e7dbf0f3b969e05a9392aa0f986a3ea918840da58aaffc4",
+    "encodec/modules/norm.py": "23d5727c362bfcd43ee8ba2972531b6b63991a974c11a9156b179134ce2c87d3",
+    "encodec/modules/seanet.py": "3b5f4568f610506b1e443829e30929191096f78bd64ae5e68f419d63e0f15fdf",
+    "encodec/modules/transformer.py": "2f15cafae83dd40c84c576c75e9a4b6f75f0e7ef101fe12cd65f661da944b83d",
+    "encodec/msstftd.py": "a9777fd977e35e2c623b9b109bb14bc9f94596b7995f985fd13d3ea62dfcf042",
+    "encodec/quantization/__init__.py": "34c806bc1cafc8b835926b6f6450bee769f95eb467cf1c19b4427e9dd7e55bbc",
+    "encodec/quantization/ac.py": "7b9be56fd1ab9d2cd20567c1fde9514e86135bbc4a0891b99f1682282c47a957",
+    "encodec/quantization/core_vq.py": "2f9c006decc8953543fc3cecea365014842cf4a9771cae3c980b9f07e6abc186",
+    "encodec/quantization/vq.py": "d45227a508fa30a88f77b7a7d8f23dae7da7afeba194bdf6d8458cec3c86610e",
+    "encodec/utils.py": "043ea1b8f3f087149fdd16f8b1b8c1514615f2f36fe44b12fec542af49d56243"
+  },
+  "weights": {
+    "best_model1.pth": "cbb17a6b115318a760847e13e4aee8785440459d506e9e9707c45bd040ce4547",
+    "best_model2.pth": "7247705c5296462515a0f724568fd538a97b16c1c375ae46e8fce101ee131bcd",
+    "encodec_24khz-d7cc33bc.th": "d7cc33bcf1aad7f2dad9836f36431530744abeace3ca033005e3290ed4fa47bf"
+  }
+}

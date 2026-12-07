@@ -1,0 +1,219 @@
+{
+  "A-heavy-hit-aftershock": [
+    "Heavy impact followed by a low rumble",
+    {
+      "hit": "short-sharp-impact",
+      "rumble": "long-low-rumble"
+    },
+    [
+      {
+        "id": "tail",
+        "type": "crop",
+        "inputs": [
+          "rumble"
+        ],
+        "parameters": {
+          "start_s": 0,
+          "end_s": 1.6
+        }
+      },
+      {
+        "id": "faded",
+        "type": "fade_out",
+        "inputs": [
+          "tail"
+        ],
+        "parameters": {
+          "seconds": 0.35
+        }
+      },
+      {
+        "id": "final",
+        "type": "mix",
+        "inputs": [
+          "hit",
+          "faded"
+        ],
+        "parameters": {
+          "offsets_s": [
+            0,
+            0.12
+          ],
+          "gains": [
+            1.05,
+            0.72
+          ],
+          "headroom": 0.95
+        }
+      }
+    ]
+  ],
+  "B-racing-acceleration": [
+    "A racing engine increases in frequency and intensity",
+    {
+      "original": "racing-engine-acceleration"
+    },
+    [
+      {
+        "id": "extended",
+        "type": "adjust_frequency",
+        "inputs": [],
+        "parameters": {
+          "asset_id": "racing-engine-acceleration",
+          "seconds": 4.8,
+          "frequency_hz": 42,
+          "end_hz": 260,
+          "level": [
+            0.16,
+            0.7
+          ]
+        }
+      },
+      {
+        "id": "final",
+        "type": "envelope",
+        "inputs": [
+          "extended"
+        ],
+        "parameters": {
+          "points": [
+            [
+              0,
+              1
+            ],
+            [
+              0.6,
+              1
+            ],
+            [
+              1,
+              1.18
+            ]
+          ]
+        }
+      }
+    ]
+  ],
+  "C-two-short-taps": [
+    "Two short taps",
+    {
+      "original": "registered_generated"
+    },
+    [
+      {
+        "id": "tap",
+        "type": "generate_dsp",
+        "inputs": [],
+        "parameters": {
+          "kind": "impact",
+          "seconds": 0.12,
+          "frequency_hz": 170,
+          "amplitude": 0.48
+        }
+      },
+      {
+        "id": "two",
+        "type": "repeat",
+        "inputs": [
+          "tap"
+        ],
+        "parameters": {
+          "count": 2,
+          "gap_s": 0.26
+        }
+      },
+      {
+        "id": "final",
+        "type": "delay",
+        "inputs": [
+          "two"
+        ],
+        "parameters": {
+          "seconds": 0.04
+        }
+      }
+    ]
+  ],
+  "D-charge-and-release": [
+    "A vibration increases in frequency and intensity and ends with a short impact",
+    {
+      "hit": "short-sharp-impact"
+    },
+    [
+      {
+        "id": "charge",
+        "type": "generate_dsp",
+        "inputs": [],
+        "parameters": {
+          "kind": "sweep",
+          "seconds": 2.6,
+          "frequency_hz": 62,
+          "end_hz": 365,
+          "amplitude": 0.68,
+          "envelope": [
+            [
+              0,
+              0.08
+            ],
+            [
+              0.5,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "id": "final",
+        "type": "concatenate",
+        "inputs": [
+          "charge",
+          "hit"
+        ],
+        "parameters": {}
+      }
+    ]
+  ],
+  "E-multi-turn-edit": [
+    "Repeated short vibration pulses",
+    {
+      "original": "short-sharp-impact"
+    },
+    [
+      {
+        "id": "gain",
+        "type": "gain",
+        "inputs": [
+          "original"
+        ],
+        "parameters": {
+          "gain": 0.7
+        }
+      },
+      {
+        "id": "duration",
+        "type": "adjust_duration",
+        "inputs": [
+          "gain"
+        ],
+        "parameters": {
+          "seconds": 0.28
+        }
+      },
+      {
+        "id": "final",
+        "type": "repeat",
+        "inputs": [
+          "duration"
+        ],
+        "parameters": {
+          "count": 3,
+          "gap_s": 0.12
+        }
+      }
+    ]
+  ]
+}

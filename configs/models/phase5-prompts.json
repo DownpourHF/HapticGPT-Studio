@@ -1,0 +1,7 @@
+[
+  {"text": "Two short taps", "duration_s": 2, "seeds": [11, 23, 47]},
+  {"text": "A steady low-frequency vibration from a running motor", "duration_s": 2, "seeds": [11, 23, 47]},
+  {"text": "Rhythmic pulses that grow stronger and then fade away", "duration_s": 2, "seeds": [11, 23, 47]},
+  {"text": "Two short taps", "duration_s": 2, "seeds": [11]},
+  {"text": "Rhythmic pulses that grow stronger and then fade away", "duration_s": 3, "seeds": [11]}
+]

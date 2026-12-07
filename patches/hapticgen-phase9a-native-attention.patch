@@ -1,0 +1,62 @@
+diff --git a/audiocraft/modules/transformer.py b/audiocraft/modules/transformer.py
+--- a/audiocraft/modules/transformer.py
++++ b/audiocraft/modules/transformer.py
+@@ -20,7 +20,11 @@
+ import torch.nn as nn
+ from torch.nn import functional as F
+ from torch.utils.checkpoint import checkpoint as torch_checkpoint
+-from xformers import ops
++try:
++    from xformers import ops
++except ImportError:
++    # Native torch attention does not call xFormers operators.
++    ops = None
+
+ from .rope import RotaryEmbedding
+ from .streaming import StreamingModule
+@@ -187,7 +191,7 @@
+             assert not causal, "Causal cannot work with cross attention."
+             assert rope is None, "Rope cannot work with cross attention."
+
+-        if memory_efficient:
++        if memory_efficient and _efficient_attention_backend == 'xformers':
+             _verify_xformers_memory_efficient_compat()
+
+         self.custom = _is_custom(custom, memory_efficient)
+@@ -235,7 +239,7 @@
+         # We actually return a bias for the attention score, as this has the same
+         # convention both in the builtin MHA in Pytorch, and Xformers functions.
+         time_dim = _get_attention_time_dimension(self.memory_efficient)
+-        if self.memory_efficient:
++        if self.memory_efficient and _efficient_attention_backend == 'xformers':
+             from xformers.ops import LowerTriangularMask
+             if current_steps == 1:
+                 # If we only have one step, then we do not need a mask.
+@@ -250,6 +254,9 @@
+             past_steps = past_keys.shape[time_dim]
+         else:
+             past_steps = 0
++
++        if self.memory_efficient and current_steps == 1 and self.past_context is None:
++            return None
+
+         queries_pos = torch.arange(
+             past_steps, current_steps + past_steps, device=device).view(-1, 1)
+@@ -369,7 +376,7 @@
+                     else:
+                         bound_layout = "b t p h d"
+                     packed = rearrange(projected, f"b t (p h d) -> {bound_layout}", p=3, h=self.num_heads)
+-                    q, k, v = ops.unbind(packed, dim=2)
++                    q, k, v = packed.unbind(dim=2)
+                 else:
+                     embed_dim = self.embed_dim
+                     per_head_dim = (embed_dim // self.num_heads)
+@@ -401,7 +408,7 @@
+                 p = self.dropout if self.training else 0
+                 if _efficient_attention_backend == 'torch':
+                     x = torch.nn.functional.scaled_dot_product_attention(
+-                        q, k, v, is_causal=attn_mask is not None, dropout_p=p)
++                        q, k, v, attn_mask=attn_mask.to(q.dtype) if attn_mask is not None else None, dropout_p=p)
+                 else:
+                     x = ops.memory_efficient_attention(q, k, v, attn_mask, p=p)
+             else:

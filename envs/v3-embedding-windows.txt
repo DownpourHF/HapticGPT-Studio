@@ -1,0 +1,21 @@
+# Install into a separate target on top of envs/reward-phase6-windows-cu130.txt.
+onnxruntime==1.23.2
+tokenizers==0.22.1
+flatbuffers==25.9.23
+coloredlogs==15.0.1
+humanfriendly==10.0
+pyreadline3==3.5.6
+protobuf==6.33.5
+huggingface-hub==0.36.2
+certifi==2026.11.20
+charset-normalizer==3.5.3
+colorama==0.4.6
+filelock==4.3.2
+fsspec==2026.9.0
+idna==3.20
+packaging==26.4
+PyYAML==6.0.4
+requests==2.34.2
+tqdm==4.70.1
+typing-extensions==4.16.0
+urllib3==2.8.0

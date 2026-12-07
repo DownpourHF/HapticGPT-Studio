@@ -1,0 +1,12 @@
+diff --git a/Sound2Hap_Models/inference_model1.py b/Sound2Hap_Models/inference_model1.py
+--- a/Sound2Hap_Models/inference_model1.py
++++ b/Sound2Hap_Models/inference_model1.py
+@@ -60 +60 @@
+-            audio = self.audio_resampler(audio)
++            audio = F.resample(audio, sr, 24000)
+diff --git a/Sound2Hap_Models/inference_model2.py b/Sound2Hap_Models/inference_model2.py
+--- a/Sound2Hap_Models/inference_model2.py
++++ b/Sound2Hap_Models/inference_model2.py
+@@ -68 +68 @@
+-            audio = self.audio_resampler(audio)
++            audio = F.resample(audio, sr, 24000)

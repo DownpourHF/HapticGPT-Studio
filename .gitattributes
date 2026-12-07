@@ -1,0 +1,18 @@
+configs/data/phase1-lock.json -text
+configs/models/sound2hap-cpu.json -text
+configs/reward/phase3.json -text
+configs/evaluation/audio-v1-frozen.json -text
+src/hapticgpt/sound2hap-lock.json -text
+DIAGNOSTICS_AUDIO.md text eol=lf
+configs/reward/phase4a-extra.json text eol=lf
+scripts/audio_diagnostics.py text eol=lf
+configs/models/hapticgen-*.json text eol=lf
+configs/models/phase5-*.json text eol=lf
+configs/reward/phase5-text.json text eol=lf
+configs/reward/phase6.json text eol=lf
+configs/evaluation/text-v2-frozen.json text eol=lf
+configs/evaluation/text-v2-formal.json text eol=lf
+TEXT_FORMAL_EXPERIMENTS.md text eol=lf
+src/hapticgpt/text_reward/*.py text eol=lf
+scripts/*phase7b.py text eol=lf
+evidence/phase7b/*.json -text

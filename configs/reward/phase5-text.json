@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "features": {"audio_hz": 16000, "frame_ms": 20, "mel_bands": 32, "sequence_frames": 125, "silence_rms": 0.001},
+  "tfidf": {"ngram_range": [1, 2], "min_df": 2, "sublinear_tf": true, "max_features": 4096},
+  "logistic": {"C": 1.0, "solver": "lbfgs", "max_iter": 1500, "random_state": 2026},
+  "statistics": {"draws": 2000, "seed": 2026},
+  "tie_break": "frozen_ordinal_ascending",
+  "missing_generator": "global_training_prior_fallback",
+  "uncertain_label": "exclude_conflicting_canonical_wave_from_hard_metrics",
+  "pair_limit_train": 32
+}

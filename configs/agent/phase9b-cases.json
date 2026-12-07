@@ -1,0 +1,90 @@
+{
+  "A": {
+    "message": "设计巨龙落地的振动，开始猛烈撞击，然后低频余震，持续3秒。",
+    "requirement": "两阶段、3 秒、低频尾段及配方一致"
+  },
+  "A-export": {
+    "message": "导出当前波形",
+    "requirement": "可导出且 Canonical SHA-256 一致"
+  },
+  "B": {
+    "message": "生成发动机启动后逐渐加速的震动。",
+    "requirement": "生成 DSP 初始版本"
+  },
+  "B-gain": {
+    "message": "更强烈",
+    "requirement": "实测峰值上升"
+  },
+  "B-duration": {
+    "message": "延长到5秒",
+    "requirement": "样本数对应 5 秒"
+  },
+  "B-frequency": {
+    "message": "提高后段频率",
+    "requirement": "后段主频上升且前 65% 采样相同"
+  },
+  "B-undo": {
+    "message": "恢复之前版本",
+    "requirement": "恢复 5 秒版本并重启后可读取"
+  },
+  "C": {
+    "message": "生成两次短促敲击。",
+    "requirement": "实际 HapticGen GPU，检测两事件并有限修正"
+  },
+  "D": {
+    "message": "从这个音频生成触觉振动",
+    "requirement": "三条真实 Sound2Hap 候选及 Audio Reward"
+  },
+  "D-save": {
+    "message": "保存这个效果",
+    "requirement": "实际写入会话素材库"
+  },
+  "E": {
+    "message": "分析这个新触觉波形",
+    "requirement": "中英文实测描述、实际相似素材"
+  },
+  "F": {
+    "message": "设计科幻能量蓄力，渐强，最后释放冲击，持续3秒。",
+    "requirement": "前段渐强向上扫频，最后冲击"
+  },
+  "G-no-match": {
+    "message": "Search xyzzy qqqvzzzzx",
+    "requirement": "无匹配正确返回"
+  },
+  "G-budget": {
+    "message": "Create a DSP tone at 90 Hz for 2 seconds",
+    "requirement": "一次工具预算，保留未测候选"
+  },
+  "G-unknown": {
+    "message": "Create a DSP tone at 120 Hz for 2 seconds, no discomfort",
+    "requirement": "120 Hz 与 2 秒实测，感知排除保留 unknown"
+  },
+  "G-correction": {
+    "message": "Create a DSP tone at 90 Hz for 2 seconds, peak below 0.2",
+    "requirement": "实测峰值超限触发一次显式增益修正，原候选保留"
+  },
+  "G-cancel": {
+    "message": "Use AI to generate a five-second steady motor vibration",
+    "requirement": "生成中取消，请求及终态分开保存"
+  },
+  "G-timeout": {
+    "message": "Use HapticGen AI to generate a soft wind vibration",
+    "requirement": "真实 Worker 用 0.1 秒受控超时"
+  },
+  "G-api": {
+    "message": "Create a two-second velvet shutter vibration",
+    "requirement": "缺少 API 配置时明确失败"
+  },
+  "G-parameter": {
+    "message": "Create a DSP effect",
+    "requirement": "非法嵌套参数拒绝"
+  },
+  "G-handle": {
+    "message": "Describe the current waveform",
+    "requirement": "未授权信号拒绝"
+  },
+  "G-tool": {
+    "message": "Create a DSP effect",
+    "requirement": "未授权工具拒绝"
+  }
+}

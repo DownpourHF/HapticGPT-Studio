@@ -1,0 +1,9 @@
+{
+  "worker_python": "../../.venv-sound2hap/Scripts/python.exe",
+  "upstream": "../../third_party/Sound2Hap-b37ee9752c1758a29f31bb29aece1e4f0eba1cf8",
+  "encodec": "../../third_party/encodec-0e2d0aed29362c8e8f52494baf3e6f99056b214f",
+  "weights": "../../weights/sound2hap",
+  "split_lock": "../data/phase1-lock.json",
+  "threads": 4,
+  "timeout_seconds": 1800
+}

@@ -1,0 +1,1 @@
+"""HapticGPT project package."""

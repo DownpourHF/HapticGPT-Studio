@@ -1,0 +1,19 @@
+{
+  "runtime_version": "phase9a-runtime-v1",
+  "text_cpu": "../models/hapticgen-cpu.json",
+  "audio_cpu": "../models/sound2hap-cpu.json",
+  "text_cuda": {
+    "worker_python": "../../.venv-hapticgen-gpu/Scripts/python.exe",
+    "upstream": "../../third_party/phase9a-hapticgen-sdpa",
+    "weights": "../../weights/hapticgen",
+    "t5": "../../weights/t5-large",
+    "threads": 6,
+    "lock": "hapticgen-gpu-lock.json"
+  },
+  "audio_reward": "team-preview-audio-reward.json",
+  "text_reward": "team-preview-text-reward.json",
+  "reward_python": "../../.venv-reward6/Scripts/python.exe",
+  "cache_bytes": 134217728,
+  "idle_seconds": 300,
+  "default_timeout_s": 180
+}

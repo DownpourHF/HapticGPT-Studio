@@ -1,0 +1,549 @@
+{
+  "require_all_decisions": true,
+  "session_groups": [],
+  "session_evidence": "Validated published filename suffixes against JSON filename, raw prompt consistency, unique token/prefix and slot; verified batch is a generation request proxy, not a participant ID.",
+  "decisions": [
+    {
+      "key": "0080b14f675f10f015f270dc975326dde5cc412ca2beaeaa86855e8e05172cbd",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.245935,
+        "uncentered_cosine": 0.999109
+      }
+    },
+    {
+      "key": "03151f6bc5ffd7e2929af96ae04632daec3f5eea140fae95c73a8bd2540f5302",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.999968,
+        "uncentered_cosine": 0.999968
+      }
+    },
+    {
+      "key": "07242b5272d49260cefc05d4fedd379fc6792db12c276da8cf32065f1a775d28",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.512765,
+        "uncentered_cosine": 0.999825
+      }
+    },
+    {
+      "key": "0eef4e88bcffdeb6cc80a2592ce417d188a0a9ef840e87636d9b5bb5b0779367",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.280513,
+        "uncentered_cosine": 0.998373
+      }
+    },
+    {
+      "key": "1e8e43e830e108d4afbf98599b00ed150e33658f547d2cbf116009bb999e233b",
+      "action": "merge",
+      "evidence": "same gym scene with a sensation appended"
+    },
+    {
+      "key": "205c3a2364fbddfe98ecff7a4c365e0958bfa37af6702d9b8c62a297ef06fa81",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.38515,
+        "uncentered_cosine": 0.999642
+      }
+    },
+    {
+      "key": "25a95bf8c0fc647e2c338ed31921d84405fe9356a3a057f69f10734bf1d0350f",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.220596,
+        "uncentered_cosine": 0.999482
+      }
+    },
+    {
+      "key": "2cbac90a9a69018177d79f6da6b90ba3474343c02875d026c19477a29ff9908d",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.212317,
+        "uncentered_cosine": 0.999458
+      }
+    },
+    {
+      "key": "305d1537ae58891eb87f902d5bd4ee6159c9dc2e0eb027fa95ac62c7c4474714",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.399067,
+        "uncentered_cosine": 0.999655
+      }
+    },
+    {
+      "key": "320fca0ffa5f053380138801b7276ce24c5ce09110e0b97068a1a340c92f72e8",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.027551,
+        "uncentered_cosine": 0.976454
+      }
+    },
+    {
+      "key": "329953f5da7d8f461828543de9ff8f7d1c7f9f0d2cf178c0a3b2f945e282c74a",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.99325,
+        "uncentered_cosine": 0.999325
+      }
+    },
+    {
+      "key": "37ba389e9a844c53f430334d25552a7a4e278da5bc6643516b77ded799f4524a",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.305815,
+        "uncentered_cosine": 0.998591
+      }
+    },
+    {
+      "key": "393715941f587ed8a412317ba7a7b7247f54303dcdd98381faf6e8ecfab17a16",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.981354,
+        "uncentered_cosine": 0.999789
+      }
+    },
+    {
+      "key": "3cb5dd2512100215768f6b40a659be1a2527acde48a85c8e32d8e51418b36ef8",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.551385,
+        "uncentered_cosine": 0.999676
+      }
+    },
+    {
+      "key": "3d0342f193b49a1fae7ea5e71e25e68e73dc0b9ef82cef046de3aafd25189533",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.284692,
+        "uncentered_cosine": 0.998007
+      }
+    },
+    {
+      "key": "3dd67aa165fde4734dfed434c20ac9b03c226f8073bcfa1dcb2f992156e0d0bb",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.381607,
+        "uncentered_cosine": 0.999634
+      }
+    },
+    {
+      "key": "3e4eb4b18c3ba7367dcb8e55939e3469b505d27ab7e24e5916019cc9cad8960e",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.270163,
+        "uncentered_cosine": 0.999044
+      }
+    },
+    {
+      "key": "4321db37b2abb05f5ff0cd1584903c68a4c72ad598de54d84b0336ee43bdf812",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.319009,
+        "uncentered_cosine": 0.999143
+      }
+    },
+    {
+      "key": "4570dd72cd09d4c7015fa4a4c38e3579c1f36627eeec20c71ef1938ceda0fa63",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.184472,
+        "uncentered_cosine": 0.99937
+      }
+    },
+    {
+      "key": "4e6ffe038b5840b6affc9be3796f8c9888bbb7e218d1073bea057d63ca61b936",
+      "action": "merge",
+      "evidence": "same walking scene with surface specified in one variant"
+    },
+    {
+      "key": "5684b1cd92d315b4d920194799b34dfeaefb0af3e1c4501ac9d2f8a71a0cff86",
+      "action": "merge",
+      "evidence": "same motion and contact with an adjective added"
+    },
+    {
+      "key": "57dfe216e3f2e33bf95fe6286201f585cb756e41da787d8abd056c952557dd0b",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.934525,
+        "uncentered_cosine": 0.993453
+      }
+    },
+    {
+      "key": "59f3ac469d05994474945c9346f0a4aa529b7c63d49c2dbf3fa06c95f4154b1f",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.421251,
+        "uncentered_cosine": 0.999711
+      }
+    },
+    {
+      "key": "5d0e52cc2509f506931b8d9e46b5353b762b186a07d01ec1431bf044bc6eed22",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.99325,
+        "uncentered_cosine": 0.999325
+      }
+    },
+    {
+      "key": "5ecf455d509531ae409efeeba5ad73be88740d36272d9caa1507ce374942b516",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.935925,
+        "uncentered_cosine": 0.993592
+      }
+    },
+    {
+      "key": "618b77c093001f66304aa62d0c0ff0c7929868ac58d518ff9788c5adc055bcba",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.99325,
+        "uncentered_cosine": 0.999325
+      }
+    },
+    {
+      "key": "6374f50a08d604ba97908a22ee256b6c536ac5542eda933299fb1fc8d1985eec",
+      "action": "merge",
+      "evidence": "same event with a count appended"
+    },
+    {
+      "key": "64462c8664e76b908d3c453d005c89f55be763cad9757613d5790ae1ccba31ae",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.199641,
+        "uncentered_cosine": 0.998714
+      }
+    },
+    {
+      "key": "6a2e938776474600a903f1ac80c01f30f7ec9bdd8d19f89121590304804850cf",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.236548,
+        "uncentered_cosine": 0.999121
+      }
+    },
+    {
+      "key": "6adcdb0b5dfe5f09a7f58370b73743a25ad39fdccca9cc3b7cb457d63456bab9",
+      "action": "merge",
+      "evidence": "same action with a pace qualifier appended"
+    },
+    {
+      "key": "6de0d7aa380e20dec05a6e9b93090742a8c8ee3471714eafcd5fb033e9bd13ef",
+      "action": "merge",
+      "evidence": "same contact and interrupted motion with a phrase omitted"
+    },
+    {
+      "key": "6e4b2aee1310582121b2dc9dcc80f32cff5db9f3b2ac1d00d0a152c70c8cbeb2",
+      "action": "merge",
+      "evidence": "same alarm with context appended"
+    },
+    {
+      "key": "6e5c6a062cecbff1d45ae045530520cd04dfebe70154015cef04256600349cbf",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.269352,
+        "uncentered_cosine": 0.999207
+      }
+    },
+    {
+      "key": "6f5a8dafdd9b3b383c831c9c2b0347c8ad4021917de1ab0183830494d7d49280",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.113072,
+        "uncentered_cosine": 0.998861
+      }
+    },
+    {
+      "key": "712316839eaf0a36388740b96c87cde6c9cc00e6f546414cc541fb9db5bc3233",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.469106,
+        "uncentered_cosine": 0.999634
+      }
+    },
+    {
+      "key": "757c1a75efd209577fd4e7a2d25280b3b69fd80a4789b523f8f24e345fce5084",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.507781,
+        "uncentered_cosine": 0.99969
+      }
+    },
+    {
+      "key": "7808cf44babfe8583d67986cdd35761401bd6587e629dd3b89e831cef389e5e6",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.968018,
+        "uncentered_cosine": 0.999613
+      }
+    },
+    {
+      "key": "788c0a129c6b8395aad17a9d0de6c222ebb0104fcae06f4b273801d5110fc05a",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.205262,
+        "uncentered_cosine": 0.999446
+      }
+    },
+    {
+      "key": "79663a4b082a917310234936689eae9bdb77ab762a16cd8f9e1a5c5700fa752f",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.538625,
+        "uncentered_cosine": 0.999764
+      }
+    },
+    {
+      "key": "88aaf9395dd18f6bd7e0e30b0b701c460a87d44ff9e76d717f0476cab044aa16",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.446618,
+        "uncentered_cosine": 0.999328
+      }
+    },
+    {
+      "key": "8eecb4150c34f618deffd9cae3453888604dd233fbc3056ca2712d21248dfc9e",
+      "action": "merge",
+      "evidence": "same action with a count appended"
+    },
+    {
+      "key": "8fb70ee0669247c01ba1faf4ee3d748304979e96ac9d72324597d3b75e91e18d",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.053092,
+        "uncentered_cosine": 0.976624
+      }
+    },
+    {
+      "key": "90bd024f1d0b0d5f19bdf19e6dc392bd81bf63901300402bf79eafdb93431d9c",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.999984,
+        "uncentered_cosine": 0.999984
+      }
+    },
+    {
+      "key": "92a89cfe20bf6f3811fd71554274f5d255141ab8feadcc6ca34e10c7e206d09f",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.99325,
+        "uncentered_cosine": 0.999325
+      }
+    },
+    {
+      "key": "94a2b47cfeea79bede12b2904d3ccbd6ba1a765ead9e1be7dbb9c581e6d8c885",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.99325,
+        "uncentered_cosine": 0.999325
+      }
+    },
+    {
+      "key": "95e8a12be793573108258719e0265f4cad7d4a5ac8be6775351264366c1bb412",
+      "action": "merge",
+      "evidence": "same freestyle stroke and location"
+    },
+    {
+      "key": "96b7e4624f334e406995aa6d624ac47a1b9d034b5ce76352dd051eb06d7a6e7b",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.9459,
+        "uncentered_cosine": 0.994589
+      }
+    },
+    {
+      "key": "9e36a7f3f84555b4315d408a4ed323cb0557f0a16407b5b6762b4e700dcacd6c",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.952215,
+        "uncentered_cosine": 0.999375
+      }
+    },
+    {
+      "key": "b1287fa03036ff40529d8688b9f432b97a91b7069ff75f700e536916364b9eb1",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.943855,
+        "uncentered_cosine": 0.999267
+      }
+    },
+    {
+      "key": "b1440e5fe0dc7a5ab1d78b6f9fa4f8384dcf2eb6a1ab55e06431ce2fb3280f19",
+      "action": "merge",
+      "evidence": "same driving scene with an intensity qualifier appended"
+    },
+    {
+      "key": "b6da499fc871d27d3157c0636629137b63ff5ab563348b57fc13f385624fef09",
+      "action": "merge",
+      "evidence": "existing exact original/variant linkage; reviewed the wording"
+    },
+    {
+      "key": "bb3d038a4347384913185a834faf04604f14a600b9aa8f53d13793fd58f6f37b",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.170304,
+        "uncentered_cosine": 0.999297
+      }
+    },
+    {
+      "key": "bd2a99916b54b6f623636be80926ce0130b30ddc474d09eba4076140289842cb",
+      "action": "merge",
+      "evidence": "same luggage scene with wording differences"
+    },
+    {
+      "key": "be06cb9b5ea0ed4e295db933496d1fb1e8fc4bc4c049e12bd96692049440a9ca",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.496337,
+        "uncentered_cosine": 0.999698
+      }
+    },
+    {
+      "key": "bfd425b575277522677bb9761c834fd64d466ab9a8775013663ad3c1d29ca8bb",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.971098,
+        "uncentered_cosine": 0.999678
+      }
+    },
+    {
+      "key": "c32b354c03b99b644a11a9996f953dcc43fe4dfe34b3f002ad63356d53b57e84",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.322749,
+        "uncentered_cosine": 0.998054
+      }
+    },
+    {
+      "key": "c355716ddf89f02012715f9a4cd537b26c9963a7d6a66d56e534ed1c6e272e2d",
+      "action": "merge",
+      "evidence": "same action with a pace qualifier appended"
+    },
+    {
+      "key": "cfef3f0a39eedd401ae4c87be6ceba20cd07c1d64a6a4dae443359ba2050dc39",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.213118,
+        "uncentered_cosine": 0.999485
+      }
+    },
+    {
+      "key": "d59c4cb72b747f1600ae698f81b8b7feef4b6ccf367867d9a97391548f72843b",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.411156,
+        "uncentered_cosine": 0.99932
+      }
+    },
+    {
+      "key": "dee83969de88a09a9a160939b628c5c7ca7396cf7278ff0c180220ee3e29cfb1",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.958751,
+        "uncentered_cosine": 0.999458
+      }
+    },
+    {
+      "key": "e702c298087bb3f7ee119b7729fdda597b8ae675e460f0d25b14a209f299049b",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.972791,
+        "uncentered_cosine": 0.999643
+      }
+    },
+    {
+      "key": "efe64efb3fdd37c10a3ca616434723bd492f2a120ca9b3c8912c92eb270739de",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.99325,
+        "uncentered_cosine": 0.999325
+      }
+    },
+    {
+      "key": "f0be0a5935eee550cfc06cfa74fd95a2bac9eba86823a31be797773bb1201843",
+      "action": "merge",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.99325,
+        "uncentered_cosine": 0.999325
+      }
+    },
+    {
+      "key": "f9df19bcc7913507f4d80ac4c1176309546772f3a81ec40553ec9d09f8b8ea6e",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.554418,
+        "uncentered_cosine": 0.999651
+      }
+    },
+    {
+      "key": "fb362ab2dc583d5bcf080e9dbe1062e782f05a1184008c651bda0bff8618d71b",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.48949,
+        "uncentered_cosine": 0.999792
+      }
+    },
+    {
+      "key": "fb97cc29f3d5e9d3daf3d90d6c4bedd035eeffd186bee0f6e4722269730e5a9c",
+      "action": "distinct",
+      "evidence": {
+        "method": "full aligned source frames, DC-centered Pearson; retain if >= 0.90",
+        "centered_pearson": 0.174257,
+        "uncentered_cosine": 0.99937
+      }
+    }
+  ]
+}

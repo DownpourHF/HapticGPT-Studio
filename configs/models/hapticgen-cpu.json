@@ -1,0 +1,9 @@
+{
+  "worker_python": "../../.venv-hapticgen/Scripts/python.exe",
+  "upstream": "../../third_party/HapticGen-e865b7bf580281c622a4d17b77111396ad4e2f2b",
+  "weights": "../../weights/hapticgen",
+  "t5": "../../weights/t5-large",
+  "threads": 6,
+  "timeout_seconds": 1800,
+  "sampling": {"use_sampling": true, "top_k": 250, "top_p": 0.0, "temperature": 1.0, "cfg_coef": 3.0, "two_step_cfg": false, "extend_stride": 2.0}
+}

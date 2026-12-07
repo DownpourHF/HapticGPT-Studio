@@ -1,0 +1,69 @@
+{
+  "primary_model": "dual-ensemble",
+  "models": {
+    "dual-ensemble": {
+      "aggregation": "mean_predicted_scores",
+      "identity": {
+        "feature_cache_version": "75164f30d512f38201340a80ecfe68e920cbb9a4cdc8f112f685b8c6f0100676",
+        "feature_config": {
+          "audio_hz": 16000,
+          "frame_ms": 20,
+          "mel_bands": 32,
+          "sequence_frames": 125,
+          "silence_rms": 0.001
+        },
+        "model_version": "audio-reward-v1",
+        "shapes": {
+          "audio_spectrum": [
+            32,
+            125
+          ],
+          "audio_stats": [
+            18
+          ],
+          "haptic_spectrum": [
+            4,
+            33,
+            125
+          ],
+          "haptic_stats": [
+            4,
+            18
+          ]
+        },
+        "spec": {
+          "audio": true,
+          "haptic": true,
+          "loss": "regression",
+          "match": false
+        }
+      },
+      "members": [
+        {
+          "epoch": 15,
+          "parameters": 19745,
+          "path": "runs/phase3-validation/dual-11/best.pt",
+          "seed": 11,
+          "sha256": "a0f5c39164f1b6e64db0013f52f86b5c5a64a6ed9547ff3c5828db28f63748b1",
+          "training_commit": "860294cec66f8c88fb1b8f197cf3fcfce7e718ba"
+        },
+        {
+          "epoch": 3,
+          "parameters": 19745,
+          "path": "runs/phase3-validation/dual-23/best.pt",
+          "seed": 23,
+          "sha256": "1a6e76ed97445bd8ceaac47dd84987022b83e693273c8f1fe70696fdf843231d",
+          "training_commit": "860294cec66f8c88fb1b8f197cf3fcfce7e718ba"
+        },
+        {
+          "epoch": 26,
+          "parameters": 19745,
+          "path": "runs/phase3-validation/dual-47/best.pt",
+          "seed": 47,
+          "sha256": "d2888a23d071f976bd24aee95bcb01bd35a0c498a24c36aeb9b2788023700927",
+          "training_commit": "860294cec66f8c88fb1b8f197cf3fcfce7e718ba"
+        }
+      ]
+    }
+  }
+}

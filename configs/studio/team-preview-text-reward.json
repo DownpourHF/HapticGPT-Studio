@@ -1,0 +1,44 @@
+{
+  "primary_model": {
+    "aggregation": "arithmetic_mean_member_sigmoid",
+    "generation": {
+      "seeds": [
+        11,
+        47,
+        23,
+        59,
+        71,
+        97
+      ],
+      "target": 3
+    },
+    "members": [
+      {
+        "epoch": 11,
+        "path": "runs/phase6-matrix/dual_bce/11/best.pt",
+        "scaler_sha256": "1dac5c69929d96ff9ea8f11b679ec17b67b22950c9344e931dacbeb1b5e67d5c",
+        "seed": 11,
+        "sha256": "0f6a4373633228677ca26199a85fa3ef74edf2f2e652b79c7802bd4f251e370e",
+        "tfidf_sha256": "23da4e377cc6264c5b93d57d50c4a8247f4b8a1f4aa13c9a0f5d1772529dded4"
+      },
+      {
+        "epoch": 1,
+        "path": "runs/phase6-matrix/dual_bce/23/best.pt",
+        "scaler_sha256": "1dac5c69929d96ff9ea8f11b679ec17b67b22950c9344e931dacbeb1b5e67d5c",
+        "seed": 23,
+        "sha256": "a87670df91fdf596fa0d79ce6ef7bd5942201a1bd2bc283b2db3040cad93f86f",
+        "tfidf_sha256": "23da4e377cc6264c5b93d57d50c4a8247f4b8a1f4aa13c9a0f5d1772529dded4"
+      },
+      {
+        "epoch": 1,
+        "path": "runs/phase6-matrix/dual_bce/47/best.pt",
+        "scaler_sha256": "1dac5c69929d96ff9ea8f11b679ec17b67b22950c9344e931dacbeb1b5e67d5c",
+        "seed": 47,
+        "sha256": "a0386041877b15ce1407a2c8e221585da3cc227fabdaa54a3e3ebef30941f438",
+        "tfidf_sha256": "23da4e377cc6264c5b93d57d50c4a8247f4b8a1f4aa13c9a0f5d1772529dded4"
+      }
+    ],
+    "name": "dual_bce",
+    "score_type": "probability"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "version": "audio-reward-v1",
+  "features": {"audio_hz": 16000, "frame_ms": 20, "mel_bands": 32, "sequence_frames": 125, "silence_rms": 0.001},
+  "training": {"seeds": [11, 23, 47], "epochs": 45, "patience": 9, "batch_requests": 32, "lr": 0.001, "weight_decay": 0.001, "huber_delta": 0.1, "pair_gap": 5, "min_epochs": 5},
+  "statistics": {"bootstrap_draws": 2000, "bootstrap_seed": 2026, "pair_gaps": [0, 5, 10]},
+  "ridge_alpha": 10.0,
+  "experiments": {
+    "baselines": {"kind": "baselines"},
+    "context": {"audio": true, "haptic": false, "match": false, "loss": "regression"},
+    "haptic": {"audio": false, "haptic": true, "match": false, "loss": "regression"},
+    "dual": {"audio": true, "haptic": true, "match": false, "loss": "regression"},
+    "fusion": {"audio": true, "haptic": true, "match": true, "loss": "regression"},
+    "joint": {"audio": true, "haptic": true, "match": true, "loss": "joint", "lambda": 0.3},
+    "joint_1": {"audio": true, "haptic": true, "match": true, "loss": "joint", "lambda": 1.0},
+    "rank": {"audio": true, "haptic": true, "match": true, "loss": "ranking"},
+    "joint_no_explicit_amplitude": {"audio": true, "haptic": true, "match": true, "loss": "joint", "lambda": 0.3, "explicit_amplitude": false}
+  },
+  "suites": {
+    "main": {"baselines": [], "context": [11], "haptic": [11], "dual": [11, 23, 47], "fusion": [11, 23, 47], "joint": [11, 23, 47], "joint_1": [11, 23, 47], "rank": [11], "joint_no_explicit_amplitude": [11]},
+    "all-seeds": {"baselines": [], "context": [11, 23, 47], "haptic": [11, 23, 47], "dual": [11, 23, 47], "fusion": [11, 23, 47], "joint": [11, 23, 47], "joint_1": [11, 23, 47], "rank": [11, 23, 47], "joint_no_explicit_amplitude": [11, 23, 47]}
+  }
+}

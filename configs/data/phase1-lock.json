@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "audit_files_sha256": {
+    "candidates.jsonl": "99c712f4210aaf34a154fff147dab52addf8faaa1c10a7172e6d80559ddb4e7f",
+    "conditions.jsonl": "e76d234a83a386db080e5344102489717dda3ce9862fa18633369f9c0aad2a1c",
+    "inventory.jsonl": "80dad6126593b6b09af675303828bf40365fb9acf1f740802ba64330903d16df",
+    "issues.jsonl": "e439c2836122de3cd23b0201e9ca225c198d2775585e0780b79ff13a5724bf32",
+    "labels.jsonl": "c18548e834954ef6d2013133fc3e37e24131966fb3978a80feb8df2743a0354e"
+  },
+  "split_id": "phase1-b4b58c038c5debb9bc447f818420ff9e0aff1435ca373ccee42684f056e6635b",
+  "split_sha256": "45952cb15c021534d3783db1909c941b00f2ab8f2e910cc0a206a3946d6c1228",
+  "split_report_sha256": "36e6b19aa9f7314b5a2ce75b26b841cc5133ffb8ee5a20acf92801bb1e191fe3",
+  "pair_sha256": {
+    "train": "f4ba3b913f7d9effc40f41a19cdf99d4cf192186fc2f7422e252ce2c4b6dbd1e",
+    "validation": "798f8019fc9f420b945f68675af07bdef4c8e53966d6c158223c67e2299106d6"
+  },
+  "replay_wav_sha256": {
+    "train": [
+      {
+        "ordinal": 0,
+        "sha256": "1676d212306a5af2adbb079c32a308678c63eb353ef91260fcabf789411125cd"
+      },
+      {
+        "ordinal": 1,
+        "sha256": "1f6c6b5743ce64fbbc785cf89879a67b30f4e64d5347b3252ee664582533b50b"
+      },
+      {
+        "ordinal": 2,
+        "sha256": "5f287aa04632f521fa8a3d9d7d5ac3fc40beace4ab2e00ce6264c20519b61c81"
+      },
+      {
+        "ordinal": 3,
+        "sha256": "48ff88ddeb9a7a520d7305bddee58a3d3d08c20fda946d1cdc1b2b71f6dccb6a"
+      }
+    ],
+    "test": [
+      {
+        "ordinal": 0,
+        "sha256": "ca450c759f543d4a00737390c8608f8da3635916ba276f368b229d3d01e54ec4"
+      },
+      {
+        "ordinal": 1,
+        "sha256": "3009903127276e0c3cccdc2ed44220691dcbad7672a8e41759bb352d8b961468"
+      },
+      {
+        "ordinal": 2,
+        "sha256": "89d1ed7739eb8e917cd46b52054e33a97d959fc95e017914f713e0917d9a96b6"
+      },
+      {
+        "ordinal": 3,
+        "sha256": "13f1ddcf5c68d416b6adb54294f8ad13495f8263c24e3570531b6de57b2a186e"
+      }
+    ]
+  }
+}

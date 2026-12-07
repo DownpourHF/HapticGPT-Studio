@@ -1,0 +1,19 @@
+diff --git a/audiocraft/modules/conditioners.py b/audiocraft/modules/conditioners.py
+--- a/audiocraft/modules/conditioners.py
++++ b/audiocraft/modules/conditioners.py
+@@ -10,4 +10,5 @@
+ from itertools import chain
+ import logging
++import os
+ import math
+ from pathlib import Path
+@@ -413,6 +414,7 @@
+             warnings.simplefilter("ignore")
+             try:
+-                self.t5_tokenizer = T5Tokenizer.from_pretrained(name)
+-                t5 = T5EncoderModel.from_pretrained(name).train(mode=finetune) # type: ignore
++                source = os.environ.get("HAPTICGPT_T5_LARGE", name) if name == "t5-large" else name
++                self.t5_tokenizer = T5Tokenizer.from_pretrained(source)
++                t5 = T5EncoderModel.from_pretrained(source, use_safetensors=True).train(mode=finetune) # type: ignore
+             finally:
+                 logging.disable(previous_level)

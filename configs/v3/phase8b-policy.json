@@ -1,0 +1,9 @@
+{
+  "lexical_floor": 0.13,
+  "lexical_warning": 0.27,
+  "embedding_floor": 0.38,
+  "embedding_unanchored_floor": 0.53,
+  "hybrid_floor": 0.25,
+  "hybrid_weights": [0.4, 0.4, 0.2],
+  "feature_weights": {"duration": 0.16, "rhythm": 0.27, "frequency": 0.36, "envelope": 0.21}
+}

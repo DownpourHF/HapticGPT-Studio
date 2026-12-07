@@ -1,0 +1,4 @@
+# Isolated Windows Python 3.13 environment.
+--extra-index-url https://download.pytorch.org/whl/cu130
+-r reward-windows-cu130.txt
+-r text-baseline-windows.txt

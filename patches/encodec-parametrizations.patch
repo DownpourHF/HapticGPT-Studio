@@ -1,0 +1,6 @@
+diff --git a/encodec/modules/conv.py b/encodec/modules/conv.py
+--- a/encodec/modules/conv.py
++++ b/encodec/modules/conv.py
+@@ -16 +16 @@
+-from torch.nn.utils import spectral_norm, weight_norm
++from torch.nn.utils.parametrizations import spectral_norm, weight_norm

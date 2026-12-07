@@ -1,0 +1,17 @@
+{
+  "version": "phase4a-extra-v1",
+  "seeds": [11, 23, 47],
+  "shuffle_seeds": [1401, 1402, 1403, 1404, 1405, 1406, 1407, 1408, 1409, 1410],
+  "shuffle_algorithm": "PCG64 randomized row/column order; minimum-cost one-to-one assignment prioritizing different src_file; forbid self",
+  "logo_algorithms": ["freqshift", "hapticgen", "percept", "pitchmatch"],
+  "logo_models": ["dual", "haptic"],
+  "amplitude": {"modes": {"peak": 1.0, "rms": 0.25}, "epsilon": 1e-8, "cache_version": "amplitude-copy-v1"},
+  "expected": {"train_requests": 492, "validation_requests": 153, "candidates_per_request": 4},
+  "training_config": "configs/reward/phase3.json",
+  "freeze": "configs/evaluation/audio-v1-frozen.json",
+  "frozen_git_ref": "ad8717d",
+  "validation_reference": "runs/phase4a-validation",
+  "baseline_reference": "runs/phase3-validation/baseline_fit.json",
+  "generation_records": "runs/phase4a-checks/generation-final",
+  "generation_runs": ["public", "validation", "48k", "short_u8", "duplicates"]
+}

@@ -8,14 +8,14 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "v2.0.0-team-preview.1"
+VERSION = "v2.0.0-team-preview.2"
 NAME = "HapticGPT-Team-Preview-Windows.zip"
 SOURCE = (
     ".env.example", ".gitattributes", ".gitignore", "pyproject.toml",
     "Setup_HapticGPT.bat", "setup_hapticgpt.ps1", "Launch_HapticGPT.vbs", "Stop_HapticGPT.vbs",
     "launch_hapticgpt.ps1", "stop_hapticgpt.ps1", "start_studio.ps1", "create_shortcuts.ps1",
     "README.md", "README_CN.md", "QUICKSTART.md", "INSTALLATION.md", "RESEARCH_GUIDE.md",
-    "TROUBLESHOOTING.md", "CONTRIBUTING.md", "THIRD_PARTY_NOTICES.md", "RELEASE_NOTES.md",
+    "TROUBLESHOOTING.md", "CONTRIBUTING.md", "THIRD_PARTY_NOTICES.md", "RELEASE_NOTES.md", "GITHUB_PUBLISHING.md",
     "V3_STANDARD_ASSET_LICENSE.md", "assets/HapticGPT.ico", "assets/team-preview/*.png",
     "assets/third-party/*.txt", "src/**/*.py", "src/hapticgpt/sound2hap-lock.json",
     "configs/**/*.json", "envs/*.txt", "patches/*.patch",
@@ -97,7 +97,7 @@ def verify(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=Path("review/team-preview"))
+    parser.add_argument("--output", type=Path, default=Path("review/team-preview-public"))
     parser.add_argument("--studio", type=Path, default=ROOT / "studio", help="Frontend source and build directory")
     parser.add_argument("--verify", type=Path, help="Verify an existing package without building it")
     args = parser.parse_args()

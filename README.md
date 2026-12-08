@@ -2,7 +2,7 @@
 
 # HapticGPT V2
 
-**AI Haptic Design Studio · AIR5212 Team Preview**
+**AI Haptic Design Studio · AIR5212 public preview**
 
 Design vibration effects for game events, interactive feedback and audio cues. Work from a prompt, a WAV file or a procedural recipe. Compare candidate waveforms, adjust the selected signal and preview how it maps to device output.
 
@@ -33,7 +33,7 @@ flowchart LR
 
 ## Get started
 
-1. From this private repository's **Releases**, download `HapticGPT-Team-Preview-Windows.zip` and extract it. Install 64-bit Python 3.13 on Windows. The included frontend runs in a modern browser.
+1. Open **Releases**, choose **HapticGPT V2 Team Preview 2**, and download `HapticGPT-Team-Preview-Windows.zip` and `SHA256SUMS.txt`. Verify the ZIP before extracting it. Install 64-bit Python 3.13 on Windows. The included frontend runs in a modern browser.
 2. Double-click `Setup_HapticGPT.bat`. When it finishes, double-click `Launch_HapticGPT.vbs` to open the Studio.
 3. Choose **Saved Demos → Dragon Landing** to view a procedural sample, or start with the [Quick Demo walkthrough](QUICKSTART.md). Close the background service with `Stop_HapticGPT.vbs`.
 
@@ -49,4 +49,6 @@ flowchart LR
 
 HapticGen and Sound2Hap provide upstream generation. The AIR5212 team built the Studio workflow, DSP and editing tools, Agent integration, preference ranking and evaluation, provenance tracking, and device output integration. [Upstream research, licenses and attribution](THIRD_PARTY_NOTICES.md) · [Team contributions](CONTRIBUTING.md)
 
-Quick Demo uses procedural signals and synthetic audio. Neural generation and learned ranking require the optional assets. Reward scores are engineering guidance. Phase 16 covers single-machine Windows software checks; fresh Full Studio setup on a second machine and physical DualSense acceptance remain open. The Team Preview is a private course prerelease. [Release notes](RELEASE_NOTES.md) · [Troubleshooting](TROUBLESHOOTING.md)
+Quick Demo uses procedural signals and synthetic audio. Neural generation and learned ranking require the optional assets. Reward scores are engineering guidance. Phase 16 covers single-machine Windows software checks. Fresh Full Studio setup on a second machine and physical DualSense acceptance remain open. [Release notes](RELEASE_NOTES.md) · [Troubleshooting](TROUBLESHOOTING.md)
+
+This AIR5212 course project is available for public viewing and preview downloads. The team retains copyright in its source and grants no general open-source license. GitHub's platform terms and the separately identified upstream and asset licenses apply to their respective material. [License and attribution details](THIRD_PARTY_NOTICES.md)

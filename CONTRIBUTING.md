@@ -1,6 +1,6 @@
 # Team contribution
 
-Create a short-lived branch from `main`, for example `codex/fix-setup-message`, and open a pull request. Describe the user-facing change, the verification run and any known limits. Keep generated payloads, logs, credentials, environments, models, private workspace files and datasets out of Git. Use synthetic input for shared reproducers.
+Report public bugs with a short description, reproduction steps and synthetic input. Keep logs with credentials, private workspace files, datasets and generated payloads out of reports. Approved contributors can create a short-lived branch from `main` and open a pull request. Include the verification run and any known limits. The team's source has no general open-source license. [License details](THIRD_PARTY_NOTICES.md)
 
 The AIR5212 team owns the Studio integration, Agent and tool orchestration, DSP, candidate ranking/reward training and evaluation, provenance, and device adapter work. Keep upstream model attribution with integration changes. Preserve the approved frozen research protocol, input hashes and original source evidence in the maintainer repository. [Third-party notices](THIRD_PARTY_NOTICES.md) · [Research guide](RESEARCH_GUIDE.md)
 

@@ -2,7 +2,7 @@
 
 # HapticGPT V2
 
-**AI 触觉设计工作室 · AIR5212 组员预览版**
+**AI 触觉设计工作室 · AIR5212 公开预览版**
 
 为游戏事件、交互反馈和音频提示设计振动效果。从文字提示、WAV 或程序化配方开始，比较候选波形，调整选中的信号，并预览映射后的设备指令。
 
@@ -33,7 +33,7 @@ flowchart LR
 
 ## 开始体验
 
-1. 从私有仓库的 **Releases** 下载并解压 `HapticGPT-Team-Preview-Windows.zip`。安装 64 位 Python 3.13，并准备 Edge 等现代浏览器。
+1. 从 **Releases** 打开 **HapticGPT V2 Team Preview 2**，下载 `HapticGPT-Team-Preview-Windows.zip` 和 `SHA256SUMS.txt`。比对校验值后解压。安装 64 位 Python 3.13，并准备 Edge 等现代浏览器。
 2. 双击 `Setup_HapticGPT.bat`，安装完成后双击 `Launch_HapticGPT.vbs` 打开工作室。
 3. 在 **保存的演示 → Dragon Landing** 查看程序化样例，或按[快速体验指南](QUICKSTART.md)操作。结束后双击 `Stop_HapticGPT.vbs` 停止后台服务。
 
@@ -49,4 +49,6 @@ flowchart LR
 
 HapticGen 和 Sound2Hap 提供上游生成模型。AIR5212 项目组负责工作室流程、DSP 与编辑、智能体集成、偏好评分及评价、信号来源记录和设备输出集成。[上游研究、引用和许可](THIRD_PARTY_NOTICES.md) · [团队协作](CONTRIBUTING.md)
 
-快速体验使用程序化波形与合成音频。神经模型生成和学习式排序需要单独准备模型资源。工程评分可用于比较候选，人体感知需另行验证。Phase 16 覆盖单机 Windows 软件验证，第二台机器的完整安装和 DualSense 实机验收仍待完成。本版本供课程组内预览。[版本说明](RELEASE_NOTES.md) · [常见问题](TROUBLESHOOTING.md)
+快速体验使用程序化波形与合成音频。神经模型生成和学习式排序需要单独准备模型资源。工程评分可用于比较候选，人体感知需另行验证。Phase 16 覆盖单机 Windows 软件验证，第二台机器的完整安装和 DualSense 实机验收仍待完成。[版本说明](RELEASE_NOTES.md) · [常见问题](TROUBLESHOOTING.md)
+
+本 AIR5212 课程项目的源码供公开查看，预览包可下载体验。项目组保留自有源码版权，尚未授予通用开源许可。GitHub 平台条款和单独标明的上游及素材许可分别适用。[许可和归属说明](THIRD_PARTY_NOTICES.md)

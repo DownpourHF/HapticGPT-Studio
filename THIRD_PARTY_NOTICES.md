@@ -1,6 +1,6 @@
 # Third-party notices
 
-The AIR5212 Team Preview is intended for the private course team. The project has no general open-source grant on the team's source. Keep project access within the team and obtain maintainer approval before onward redistribution. The Team Preview includes project-owned procedural recipes and screenshots of the local application. The standard DSP assets have a separate [CC0 dedication](V3_STANDARD_ASSET_LICENSE.md).
+The AIR5212 public preview lets visitors view the team source and download the Windows package for evaluation. The team retains copyright in its source. No general open-source license or permission to republish or redistribute the team source or package is granted. GitHub's terms govern platform viewing and forking. Permissions beyond those terms and the separate third-party and asset licenses below require approval from the relevant rights holders. The standard DSP assets have a separate [CC0 dedication](V3_STANDARD_ASSET_LICENSE.md).
 
 | Component | Terms and distribution |
 | --- | --- |
@@ -12,4 +12,4 @@ The AIR5212 Team Preview is intended for the private course team. The project ha
 | Additional research resources | HapticCap rights are unresolved for redistribution. ChatHAP is a research reference with AGPL-3.0 source. The Team Preview contains neither external corpus nor ChatHAP source. [HapticCap paper](https://aclanthology.org/2025.findings-emnlp.781/) · [ChatHAP paper](https://doi.org/10.1145/3706598.3713441) |
 | Frontend bundle | React, React DOM and Scheduler are MIT. Lucide carries ISC and inherited MIT notices. The Windows ZIP carries their full package notices under `frontend-licenses/`. Python runtime dependencies are fetched from PyPI under their own terms. |
 
-The Windows ZIP excludes upstream source trees, weights, datasets, recorded media and the classroom/C–D cached examples. The `patches/` folder contains small compatibility changes for pinned MIT sources. The DualSense name identifies optional Sony hardware. The Team Preview has no Sony affiliation.
+The Windows ZIP contains screenshots of the local Studio using original procedural and synthetic test inputs. The `patches/` folder contains small compatibility changes for pinned MIT sources with the applicable notices. Upstream source trees, model binaries, raw datasets, third-party media, classroom/C–D cached examples and research runs are excluded. DualSense identifies optional Sony hardware. This is an independent course project.
